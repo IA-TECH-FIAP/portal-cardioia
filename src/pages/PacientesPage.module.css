@@ -1,0 +1,86 @@
+.container {
+  padding: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  color: #ecf0f1;
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.pageDesc {
+  color: #7f8c8d;
+  margin: 0.3rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.65rem 1rem;
+  background: #16213e;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #ecf0f1;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.searchInput:focus {
+  border-color: #2980b9;
+}
+
+.searchInput::placeholder {
+  color: #4a5568;
+}
+
+.filterBtns {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filterBtn {
+  padding: 0.5rem 1rem;
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  color: #95a5a6;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.filterBtn:hover {
+  background: #16213e;
+  color: #ecf0f1;
+}
+
+.activeFilter {
+  background: #c0392b;
+  color: #fff;
+  border-color: #c0392b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.2rem;
+}
+
+.empty {
+  color: #7f8c8d;
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3rem;
+}

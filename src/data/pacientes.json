@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nome": "Maria Silva Santos",
+    "idade": 62,
+    "sexo": "F",
+    "telefone": "(11) 98765-4321",
+    "diagnostico": "Insuficiência Cardíaca",
+    "risco": "alto",
+    "ultimaConsulta": "2026-03-15"
+  },
+  {
+    "id": 2,
+    "nome": "José Carlos Oliveira",
+    "idade": 55,
+    "sexo": "M",
+    "telefone": "(11) 91234-5678",
+    "diagnostico": "Hipertensão Arterial",
+    "risco": "medio",
+    "ultimaConsulta": "2026-03-20"
+  },
+  {
+    "id": 3,
+    "nome": "Ana Paula Ferreira",
+    "idade": 48,
+    "sexo": "F",
+    "telefone": "(21) 99876-5432",
+    "diagnostico": "Arritmia Cardíaca",
+    "risco": "alto",
+    "ultimaConsulta": "2026-03-22"
+  },
+  {
+    "id": 4,
+    "nome": "Roberto Almeida Costa",
+    "idade": 70,
+    "sexo": "M",
+    "telefone": "(31) 98765-1234",
+    "diagnostico": "Angina Estável",
+    "risco": "medio",
+    "ultimaConsulta": "2026-03-25"
+  },
+  {
+    "id": 5,
+    "nome": "Fernanda Lima Souza",
+    "idade": 43,
+    "sexo": "F",
+    "telefone": "(41) 97654-3210",
+    "diagnostico": "Sopro Cardíaco",
+    "risco": "baixo",
+    "ultimaConsulta": "2026-03-28"
+  },
+  {
+    "id": 6,
+    "nome": "Carlos Eduardo Martins",
+    "idade": 58,
+    "sexo": "M",
+    "telefone": "(11) 96543-2109",
+    "diagnostico": "Fibrilação Atrial",
+    "risco": "alto",
+    "ultimaConsulta": "2026-04-01"
+  },
+  {
+    "id": 7,
+    "nome": "Patrícia Gomes Ribeiro",
+    "idade": 67,
+    "sexo": "F",
+    "telefone": "(21) 95432-1098",
+    "diagnostico": "Estenose Aórtica",
+    "risco": "alto",
+    "ultimaConsulta": "2026-04-03"
+  },
+  {
+    "id": 8,
+    "nome": "Marcos Vinícius Pereira",
+    "idade": 51,
+    "sexo": "M",
+    "telefone": "(31) 94321-0987",
+    "diagnostico": "Hipertensão Arterial",
+    "risco": "medio",
+    "ultimaConsulta": "2026-04-05"
+  }
+]

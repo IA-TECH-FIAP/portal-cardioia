@@ -1,4 +1,4 @@
-# CardioIA Portal — Interface do CardioIA
+# Portal CardioIA — Interface do CardioIA
 
 Portal responsivo em React + Vite que simula a visualização de dados de pacientes
 cardiológicos, agendamentos de consultas e métricas de risco.
